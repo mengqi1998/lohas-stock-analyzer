@@ -1,10 +1,10 @@
 {
   "stock_id": "1449",
   "dataset": "TaiwanStockPrice",
-  "start_date": "2022-01-02",
-  "end_date": "2026-12-07",
-  "latest_date": "2026-12-07",
-  "record_count": 1187,
+  "start_date": "2022-01-03",
+  "end_date": "2026-12-08",
+  "latest_date": "2026-12-08",
+  "record_count": 1188,
   "data": [
     {
       "date": "2022-01-03",
@@ -14249,6 +14249,18 @@
       "close": 9.76,
       "spread": -0.44,
       "Trading_turnover": 186
+    },
+    {
+      "date": "2026-12-08",
+      "stock_id": "1449",
+      "Trading_Volume": 141571,
+      "Trading_money": 1403096,
+      "open": 9.76,
+      "max": 10.0,
+      "min": 9.71,
+      "close": 9.92,
+      "spread": 0.16,
+      "Trading_turnover": 102
     }
   ]
 }

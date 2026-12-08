@@ -1,10 +1,10 @@
 {
   "stock_id": "2330",
   "dataset": "TaiwanStockPrice",
-  "start_date": "2022-01-02",
-  "end_date": "2026-12-07",
-  "latest_date": "2026-12-07",
-  "record_count": 1194,
+  "start_date": "2022-01-03",
+  "end_date": "2026-12-08",
+  "latest_date": "2026-12-08",
+  "record_count": 1195,
   "data": [
     {
       "date": "2022-01-03",
@@ -14333,6 +14333,18 @@
       "close": 2140.0,
       "spread": -120.0,
       "Trading_turnover": 243917
+    },
+    {
+      "date": "2026-12-08",
+      "stock_id": "2330",
+      "Trading_Volume": 39129002,
+      "Trading_money": 83293082252,
+      "open": 2125.0,
+      "max": 2150.0,
+      "min": 2105.0,
+      "close": 2130.0,
+      "spread": -10.0,
+      "Trading_turnover": 130215
     }
   ]
 }

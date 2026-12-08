@@ -2,31 +2,16 @@
   "stock_id": "3443",
   "window": 500,
   "actual_days": 500,
-  "raw_days": 1194,
+  "raw_days": 1195,
   "status": "success",
   "message": null,
   "calculation_method": "rolling_linear_regression",
   "price_adjustment": "0050 split-adjusted (pre-2025-06-18 prices divided by 4); dividends not adjusted",
-  "sigma": 1023.7616,
-  "slope": 12.63261675,
-  "intercept": -286.35588024,
+  "sigma": 1021.6466,
+  "slope": 12.67746564,
+  "intercept": -287.20567665,
   "latest_signal": "none",
   "data": [
-    {
-      "date": "2024-11-15",
-      "close": 1220.0,
-      "trend": 1535.8516,
-      "upper_1": 1838.4807,
-      "lower_1": 1233.2224,
-      "upper_2": 2141.1099,
-      "lower_2": 930.5933,
-      "buy_signal": false,
-      "sell_signal": false,
-      "signal": "none",
-      "slope": 0.99496024,
-      "intercept": 1039.36641916,
-      "sigma": 302.6292
-    },
     {
       "date": "2024-11-18",
       "close": 1180.0,
@@ -7511,6 +7496,21 @@
       "slope": 12.63261675,
       "intercept": -286.35588024,
       "sigma": 1023.7616
+    },
+    {
+      "date": "2026-12-08",
+      "close": 6390.0,
+      "trend": 6038.8497,
+      "upper_1": 7060.4962,
+      "lower_1": 5017.2031,
+      "upper_2": 8082.1428,
+      "lower_2": 3995.5565,
+      "buy_signal": false,
+      "sell_signal": false,
+      "signal": "none",
+      "slope": 12.67746564,
+      "intercept": -287.20567665,
+      "sigma": 1021.6466
     }
   ]
 }
