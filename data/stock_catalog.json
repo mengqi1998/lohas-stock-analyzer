@@ -1,6 +1,6 @@
 {
   "source": "FinMind TaiwanStockInfo",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "stocks": [
     {
       "stock_id": "00400A",
@@ -3189,7 +3189,7 @@
     },
     {
       "stock_id": "1271",
-      "stock_name": "晨暉生技",
+      "stock_name": "保威",
       "industry_category": "生技醫療業"
     },
     {
@@ -3950,12 +3950,12 @@
     {
       "stock_id": "1598",
       "stock_name": "岱宇",
-      "industry_category": "生技醫療業"
+      "industry_category": "化學生技醫療"
     },
     {
       "stock_id": "1598",
       "stock_name": "岱宇",
-      "industry_category": "化學生技醫療"
+      "industry_category": "生技醫療業"
     },
     {
       "stock_id": "1598",
@@ -5145,12 +5145,12 @@
     {
       "stock_id": "2315",
       "stock_name": "神達",
-      "industry_category": "電子工業"
+      "industry_category": "電腦及週邊設備業"
     },
     {
       "stock_id": "2315",
       "stock_name": "神達",
-      "industry_category": "電腦及週邊設備業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2316",
@@ -5320,12 +5320,12 @@
     {
       "stock_id": "2341",
       "stock_name": "英群",
-      "industry_category": "電腦及週邊設備業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2341",
       "stock_name": "英群",
-      "industry_category": "電子工業"
+      "industry_category": "電腦及週邊設備業"
     },
     {
       "stock_id": "2342",
@@ -5390,12 +5390,12 @@
     {
       "stock_id": "2350",
       "stock_name": "環電",
-      "industry_category": "電子工業"
+      "industry_category": "其他電子業"
     },
     {
       "stock_id": "2350",
       "stock_name": "環電",
-      "industry_category": "其他電子業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2351",
@@ -5770,12 +5770,12 @@
     {
       "stock_id": "2396",
       "stock_name": "精碟",
-      "industry_category": "光電業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2396",
       "stock_name": "精碟",
-      "industry_category": "電子工業"
+      "industry_category": "光電業"
     },
     {
       "stock_id": "2397",
@@ -5820,12 +5820,12 @@
     {
       "stock_id": "2403",
       "stock_name": "友尚",
-      "industry_category": "電子通路業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2403",
       "stock_name": "友尚",
-      "industry_category": "電子工業"
+      "industry_category": "電子通路業"
     },
     {
       "stock_id": "2404",
@@ -6180,12 +6180,12 @@
     {
       "stock_id": "2442",
       "stock_name": "新美齊",
-      "industry_category": "電腦及週邊設備業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2442",
       "stock_name": "新美齊",
-      "industry_category": "電子工業"
+      "industry_category": "電腦及週邊設備業"
     },
     {
       "stock_id": "2442",
@@ -6385,12 +6385,12 @@
     {
       "stock_id": "2463",
       "stock_name": "研揚",
-      "industry_category": "電子工業"
+      "industry_category": "電腦及週邊設備業"
     },
     {
       "stock_id": "2463",
       "stock_name": "研揚",
-      "industry_category": "電腦及週邊設備業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "2464",
@@ -8015,12 +8015,12 @@
     {
       "stock_id": "3020",
       "stock_name": "奇普仕",
-      "industry_category": "電子工業"
+      "industry_category": "電子通路業"
     },
     {
       "stock_id": "3020",
       "stock_name": "奇普仕",
-      "industry_category": "電子通路業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3021",
@@ -8420,12 +8420,12 @@
     {
       "stock_id": "3061",
       "stock_name": "璨圓",
-      "industry_category": "光電業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3061",
       "stock_name": "璨圓",
-      "industry_category": "電子工業"
+      "industry_category": "光電業"
     },
     {
       "stock_id": "3062",
@@ -8440,12 +8440,12 @@
     {
       "stock_id": "3063",
       "stock_name": "飛信",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "3063",
       "stock_name": "飛信",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3064",
@@ -8490,12 +8490,12 @@
     {
       "stock_id": "3080",
       "stock_name": "威力盟",
-      "industry_category": "電子工業"
+      "industry_category": "光電業"
     },
     {
       "stock_id": "3080",
       "stock_name": "威力盟",
-      "industry_category": "光電業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3081",
@@ -9025,12 +9025,12 @@
     {
       "stock_id": "3271",
       "stock_name": "其樂達",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3271",
       "stock_name": "其樂達",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "3272",
@@ -9535,12 +9535,12 @@
     {
       "stock_id": "3474",
       "stock_name": "華亞科",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "3474",
       "stock_name": "華亞科",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3479",
@@ -10020,12 +10020,12 @@
     {
       "stock_id": "3584",
       "stock_name": "介面",
-      "industry_category": "電子工業"
+      "industry_category": "光電業"
     },
     {
       "stock_id": "3584",
       "stock_name": "介面",
-      "industry_category": "光電業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3585",
@@ -10160,12 +10160,12 @@
     {
       "stock_id": "3614",
       "stock_name": "誠致",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "3614",
       "stock_name": "誠致",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "3615",
@@ -10575,12 +10575,12 @@
     {
       "stock_id": "3708",
       "stock_name": "上緯投控",
-      "industry_category": "化學工業"
+      "industry_category": "化學生技醫療"
     },
     {
       "stock_id": "3708",
       "stock_name": "上緯投控",
-      "industry_category": "化學生技醫療"
+      "industry_category": "化學工業"
     },
     {
       "stock_id": "3708",
@@ -13945,12 +13945,12 @@
     {
       "stock_id": "6165",
       "stock_name": "浪凡",
-      "industry_category": "電子工業"
+      "industry_category": "電子零組件業"
     },
     {
       "stock_id": "6165",
       "stock_name": "浪凡",
-      "industry_category": "電子零組件業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6165",
@@ -14525,12 +14525,12 @@
     {
       "stock_id": "6255",
       "stock_name": "奈普",
-      "industry_category": "光電業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6255",
       "stock_name": "奈普",
-      "industry_category": "電子工業"
+      "industry_category": "光電業"
     },
     {
       "stock_id": "6257",
@@ -14720,12 +14720,12 @@
     {
       "stock_id": "6286",
       "stock_name": "立錡",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6286",
       "stock_name": "立錡",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "6287",
@@ -14890,12 +14890,12 @@
     {
       "stock_id": "6423",
       "stock_name": "億而得-創",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6423",
       "stock_name": "億而得-創",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "6423",
@@ -14970,12 +14970,12 @@
     {
       "stock_id": "6438",
       "stock_name": "迅得",
-      "industry_category": "其他電子業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6438",
       "stock_name": "迅得",
-      "industry_category": "電子工業"
+      "industry_category": "其他電子業"
     },
     {
       "stock_id": "6441",
@@ -14985,22 +14985,22 @@
     {
       "stock_id": "6442",
       "stock_name": "光聖",
-      "industry_category": "電子工業"
+      "industry_category": "通信網路業"
     },
     {
       "stock_id": "6442",
       "stock_name": "光聖",
-      "industry_category": "通信網路業"
+      "industry_category": "電子工業"
+    },
+    {
+      "stock_id": "6443",
+      "stock_name": "元晶",
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6443",
       "stock_name": "元晶",
       "industry_category": "光電業"
-    },
-    {
-      "stock_id": "6443",
-      "stock_name": "元晶",
-      "industry_category": "電子工業"
     },
     {
       "stock_id": "6446",
@@ -15030,12 +15030,12 @@
     {
       "stock_id": "6451",
       "stock_name": "訊芯-KY",
-      "industry_category": "電子工業"
+      "industry_category": "半導體業"
     },
     {
       "stock_id": "6451",
       "stock_name": "訊芯-KY",
-      "industry_category": "半導體業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6452",
@@ -15450,12 +15450,12 @@
     {
       "stock_id": "6550",
       "stock_name": "北極星藥業-KY",
-      "industry_category": "化學生技醫療"
+      "industry_category": "生技醫療業"
     },
     {
       "stock_id": "6550",
       "stock_name": "北極星藥業-KY",
-      "industry_category": "生技醫療業"
+      "industry_category": "化學生技醫療"
     },
     {
       "stock_id": "6552",
@@ -15480,12 +15480,12 @@
     {
       "stock_id": "6558",
       "stock_name": "興能高",
-      "industry_category": "電子工業"
+      "industry_category": "其他電子業"
     },
     {
       "stock_id": "6558",
       "stock_name": "興能高",
-      "industry_category": "其他電子業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6559",
@@ -16085,12 +16085,12 @@
     {
       "stock_id": "6674",
       "stock_name": "鋐寶科技",
-      "industry_category": "電子工業"
+      "industry_category": "通信網路業"
     },
     {
       "stock_id": "6674",
       "stock_name": "鋐寶科技",
-      "industry_category": "通信網路業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6676",
@@ -17124,7 +17124,7 @@
     },
     {
       "stock_id": "6870",
-      "stock_name": "騰雲",
+      "stock_name": "騰雲*",
       "industry_category": "數位雲端類"
     },
     {
@@ -17455,17 +17455,17 @@
     {
       "stock_id": "6921",
       "stock_name": "嘉雨思-創",
+      "industry_category": "電子工業"
+    },
+    {
+      "stock_id": "6921",
+      "stock_name": "嘉雨思-創",
       "industry_category": "創新板股票"
     },
     {
       "stock_id": "6921",
       "stock_name": "嘉雨思-創",
       "industry_category": "半導體業"
-    },
-    {
-      "stock_id": "6921",
-      "stock_name": "嘉雨思-創",
-      "industry_category": "電子工業"
     },
     {
       "stock_id": "6922",
@@ -17490,12 +17490,12 @@
     {
       "stock_id": "6924",
       "stock_name": "榮惠-KY創",
-      "industry_category": "電子零組件業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "6924",
       "stock_name": "榮惠-KY創",
-      "industry_category": "電子工業"
+      "industry_category": "電子零組件業"
     },
     {
       "stock_id": "6924",
@@ -17845,12 +17845,12 @@
     {
       "stock_id": "6969",
       "stock_name": "成信實業*-創",
-      "industry_category": "創新板股票"
+      "industry_category": "綠能環保"
     },
     {
       "stock_id": "6969",
       "stock_name": "成信實業*-創",
-      "industry_category": "綠能環保"
+      "industry_category": "創新板股票"
     },
     {
       "stock_id": "6971",
@@ -18390,12 +18390,12 @@
     {
       "stock_id": "7689",
       "stock_name": "大鵬科CLMX",
-      "industry_category": "通信網路業"
+      "industry_category": "電子工業"
     },
     {
       "stock_id": "7689",
       "stock_name": "大鵬科CLMX",
-      "industry_category": "電子工業"
+      "industry_category": "通信網路業"
     },
     {
       "stock_id": "7702",
@@ -19210,17 +19210,17 @@
     {
       "stock_id": "7812",
       "stock_name": "稜研科技*-創",
+      "industry_category": "電子工業"
+    },
+    {
+      "stock_id": "7812",
+      "stock_name": "稜研科技*-創",
       "industry_category": "創新板股票"
     },
     {
       "stock_id": "7812",
       "stock_name": "稜研科技*-創",
       "industry_category": "通信網路業"
-    },
-    {
-      "stock_id": "7812",
-      "stock_name": "稜研科技*-創",
-      "industry_category": "電子工業"
     },
     {
       "stock_id": "7813",
