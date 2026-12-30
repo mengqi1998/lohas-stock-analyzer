@@ -7,26 +7,11 @@
   "message": null,
   "calculation_method": "rolling_linear_regression",
   "price_adjustment": "0050 split-adjusted (pre-2025-06-18 prices divided by 4); dividends not adjusted",
-  "sigma": 289.7394,
-  "slope": 3.21193494,
-  "intercept": 92.14523353,
+  "sigma": 289.7154,
+  "slope": 3.21232146,
+  "intercept": 94.39779641,
   "latest_signal": "none",
   "data": [
-    {
-      "date": "2024-12-05",
-      "close": 315.5,
-      "trend": 297.0393,
-      "upper_1": 334.6865,
-      "lower_1": 259.392,
-      "upper_2": 372.3338,
-      "lower_2": 221.7447,
-      "buy_signal": false,
-      "sell_signal": false,
-      "signal": "none",
-      "slope": 0.39173655,
-      "intercept": 101.56273054,
-      "sigma": 37.6473
-    },
     {
       "date": "2024-12-06",
       "close": 306.5,
@@ -7511,6 +7496,21 @@
       "slope": 3.21193494,
       "intercept": 92.14523353,
       "sigma": 289.7394
+    },
+    {
+      "date": "2026-12-30",
+      "close": 1490.0,
+      "trend": 1697.3462,
+      "upper_1": 1987.0616,
+      "lower_1": 1407.6308,
+      "upper_2": 2276.7771,
+      "lower_2": 1117.9153,
+      "buy_signal": false,
+      "sell_signal": false,
+      "signal": "none",
+      "slope": 3.21232146,
+      "intercept": 94.39779641,
+      "sigma": 289.7154
     }
   ]
 }
