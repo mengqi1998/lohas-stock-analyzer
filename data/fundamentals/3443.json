@@ -6,9 +6,9 @@
   "status": "success",
   "message": null,
   "data": {
-    "date": "2026-12-30",
-    "PER": 138.48,
-    "PBR": 58.4,
+    "date": "2026-12-31",
+    "PER": 137.58,
+    "PBR": 58.02,
     "dividend_yield": 0.29,
     "latest_quarter_EPS": 16.95,
     "EPS_date": "2026-09-30",
